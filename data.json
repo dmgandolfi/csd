@@ -1,0 +1,28 @@
+{
+    "baseDeConhecimento": [
+        {
+            "titulo": "História do Vôlei",
+            "conteudo": "<p>O voleibol foi inventado em 1895 por William George Morgan nos Estados Unidos como um esporte de menor contato físico para os participantes da ACM de Holyoke, Massachusetts. O esporte, inicialmente chamado de 'Mintonette', evoluiu com a criação da Federação Internacional de Voleibol (FIVB) em 1947 e a inclusão nos Jogos Olímpicos em 1964. No Brasil, o esporte chegou em 1915, popularizando-se através da ACM e de clubes, sendo oficialmente fundado o esporte em 1915 e 1916, com a criação da Confederação Brasileira de Voleibol (CBV) em 1954. </p>"
+        },
+        {
+            "titulo": "Regras Básicas do Vôlei",
+            "conteudo": "<ul><li>Cada equipe pode tocar na bola três vezes antes de enviá-la para o outro lado.</li><li>Um jogador não pode tocar na bola duas vezes consecutivas (exceto no bloqueio).</li><li>A bola é considerada 'fora' se atingir a antena, o chão fora da quadra, ou qualquer objeto fora da quadra.</li><li>É permitido o contato da bola com qualquer parte do corpo.</li><li>Um set é vencido pela equipe que primeiro marcar 25 pontos com uma vantagem de dois pontos.</li><li>Toque na rede: Um jogador pode tocar na rede, mas não pode interferir na jogada.</li><li>Tempo: Não há tempo limite para os sets.</li><li>Líbero: Um jogador especializado na defesa, que usa um uniforme diferente. Ele não pode sacar, bloquear ou atacar a bola acima da rede, mas pode trocar de posição com qualquer jogador de defesa sem contar como uma substituição regular.</li></ul>"
+        },
+        {
+            "titulo": "Posições dos Jogadores",
+            "conteudo": "<ul><li><strong>Levantador:</strong> O cérebro da equipe, responsável por armar as jogadas de ataque.</li><li><strong>Oposto:</strong> Atacante principal, geralmente posicionado na saída de rede.</li><li><strong>Ponteiro (ou Ponta):</strong> Atacantes que jogam nas entradas da rede e também são fundamentais no passe.</li><li><strong>Central:</strong> Jogadores altos que atuam no meio da rede, focados em ataques rápidos e bloqueios.</li><li><strong>Líbero:</strong> Especialista em defesa, não pode atacar ou sacar. Usa uma camisa de cor diferente.</li></ul>"
+        },
+        {
+            "titulo": "Principais Movimentos",
+            "conteudo": "<ul><li><strong>Saque:</strong> O início de cada ponto.</li><li><strong>Passe (ou Manchete):</strong> A recepção do saque adversário.</li><li><strong>Levantamento:</strong> A preparação para o ataque.</li><li><strong>Ataque (ou Cortada):</strong> O golpe para fazer o ponto.</li><li><strong>Bloqueio:</strong> A primeira linha de defesa contra o ataque adversário.</li><li><strong>Defesa:</strong> Ação para impedir que a bola toque o chão após o ataque.</li></ul>"
+        },
+        {
+            "titulo": "Superliga Masculina 23/24",
+            "conteudo": "<p>Lista de equipes que participaram da temporada 2023/2024.</p><ul><li>Sada Cruzeiro Vôlei</li><li>Itambé Minas</li><li>Farma Conde Vôlei São José</li><li>Vedacit Vôlei Guarulhos</li><li>Sesi Bauru</li><li>Joinville Vôlei</li><li>Araguari Vôlei</li><li>Vôlei Renata (Campinas)</li></ul>"
+        },
+        {
+            "titulo": "Superliga Feminina 23/24",
+            "conteudo": "<p>Lista de equipes que participaram da temporada 2023/2024.</p><ul><li>Gerdau Minas</li><li>Dentil/Praia Clube</li><li>Sesc RJ Flamengo</li><li>Osasco São Cristóvão Saúde</li><li>Sesi Vôlei Bauru</li><li>Barueri Volleyball Club</li></ul>"
+        }
+    ]
+}
